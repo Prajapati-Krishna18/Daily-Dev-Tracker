@@ -7222,3 +7222,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `config`
 - **Action:** Clean up messy controller code
 - **Journal:** Refactored some legacy code to be more readable and maintainable.
+
+### Tue, 01 Dec 2026 00:10:35 GMT
+- **Type:** DOCS
+- **Scope:** `readme`
+- **Action:** Add JSDoc comments to core functions
+- **Journal:** Added inline comments to complex algorithmic functions for future reference.
