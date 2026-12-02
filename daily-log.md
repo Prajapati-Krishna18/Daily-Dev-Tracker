@@ -7252,3 +7252,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `auth`
 - **Action:** Implement global state management
 - **Journal:** Bootstrapped the new service, setting up the basic connections and middleware.
+
+### Wed, 02 Dec 2026 09:12:39 GMT
+- **Type:** LEARNING
+- **Scope:** `cloud`
+- **Action:** Review AWS serverless architecture patterns
+- **Journal:** Watched a conference talk and implemented some of the learnings into a sandbox project.
