@@ -7324,3 +7324,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `utils`
 - **Action:** Simplify state management tree
 - **Journal:** Extracted repetitive logic into its own utility function to keep things DRY.
+
+### Fri, 04 Dec 2026 23:08:40 GMT
+- **Type:** REFACTOR
+- **Scope:** `hooks`
+- **Action:** Extract common logic into custom hook
+- **Journal:** Extracted repetitive logic into its own utility function to keep things DRY.
