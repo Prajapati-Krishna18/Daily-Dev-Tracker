@@ -7318,3 +7318,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `deps`
 - **Action:** Configure ESLint and Prettier rules
 - **Journal:** Cleaned up some unused files and configs.
+
+### Fri, 04 Dec 2026 19:48:28 GMT
+- **Type:** REFACTOR
+- **Scope:** `utils`
+- **Action:** Simplify state management tree
+- **Journal:** Extracted repetitive logic into its own utility function to keep things DRY.
