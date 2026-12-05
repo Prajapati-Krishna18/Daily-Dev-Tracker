@@ -7348,3 +7348,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `dsa`
 - **Action:** Review AWS serverless architecture patterns
 - **Journal:** Spent time learning some new architectural patterns.
+
+### Sat, 05 Dec 2026 19:25:20 GMT
+- **Type:** DOCS
+- **Scope:** `arch`
+- **Action:** Update setup instructions
+- **Journal:** Updated the README for better onboarding of new contributors.
