@@ -7336,3 +7336,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `ui`
 - **Action:** Fix flaky integration tests
 - **Journal:** Squashed some technical debt bugs, which should improve overall stability.
+
+### Sat, 05 Dec 2026 10:38:28 GMT
+- **Type:** DOCS
+- **Scope:** `setup`
+- **Action:** Document API endpoints with Swagger
+- **Journal:** Updated the README for better onboarding of new contributors.
