@@ -7366,3 +7366,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `hooks`
 - **Action:** Simplify state management tree
 - **Journal:** Cleaned up tech debt. Broke down large functions into smaller, testable units.
+
+### Sun, 06 Dec 2026 10:18:00 GMT
+- **Type:** DOCS
+- **Scope:** `readme`
+- **Action:** Update setup instructions
+- **Journal:** Added inline comments to complex algorithmic functions for future reference.
