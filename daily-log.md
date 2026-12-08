@@ -7408,3 +7408,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `lint`
 - **Action:** Update npm packages to latest versions
 - **Journal:** Updated dependencies, bumping versions to clear some security advisories.
+
+### Tue, 08 Dec 2026 00:38:06 GMT
+- **Type:** REFACTOR
+- **Scope:** `utils`
+- **Action:** Reorganize folder structure for domain driven design
+- **Journal:** Optimized the performance of a slow path. Looks much better on the profiler now.
