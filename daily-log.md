@@ -7510,3 +7510,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `setup`
 - **Action:** Add JSDoc comments to core functions
 - **Journal:** Fleshed out the API documentation for the newly added endpoints.
+
+### Fri, 11 Dec 2026 10:39:11 GMT
+- **Type:** REFACTOR
+- **Scope:** `components`
+- **Action:** Simplify state management tree
+- **Journal:** Extracted repetitive logic into its own utility function to keep things DRY.
