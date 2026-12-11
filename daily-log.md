@@ -7504,3 +7504,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `services`
 - **Action:** Extract common logic into custom hook
 - **Journal:** Refactored some legacy code to be more readable and maintainable.
+
+### Fri, 11 Dec 2026 08:00:48 GMT
+- **Type:** DOCS
+- **Scope:** `setup`
+- **Action:** Add JSDoc comments to core functions
+- **Journal:** Fleshed out the API documentation for the newly added endpoints.
