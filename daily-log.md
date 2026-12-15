@@ -7624,3 +7624,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `build`
 - **Action:** Tweak GitHub Actions CI pipeline
 - **Journal:** Fixed some linter warnings across the codebase and enforced stricter rules.
+
+### Tue, 15 Dec 2026 12:34:23 GMT
+- **Type:** DOCS
+- **Scope:** `readme`
+- **Action:** Update architecture diagrams
+- **Journal:** Updated the README for better onboarding of new contributors.
