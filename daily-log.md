@@ -7636,3 +7636,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `api`
 - **Action:** Update architecture diagrams
 - **Journal:** Updated the README for better onboarding of new contributors.
+
+### Tue, 15 Dec 2026 21:36:10 GMT
+- **Type:** REFACTOR
+- **Scope:** `config`
+- **Action:** Reorganize folder structure for domain driven design
+- **Journal:** Cleaned up tech debt. Broke down large functions into smaller, testable units.
