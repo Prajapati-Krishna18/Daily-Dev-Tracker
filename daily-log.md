@@ -7612,3 +7612,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `build`
 - **Action:** Update npm packages to latest versions
 - **Journal:** Fixed some linter warnings across the codebase and enforced stricter rules.
+
+### Tue, 15 Dec 2026 02:38:34 GMT
+- **Type:** DOCS
+- **Scope:** `arch`
+- **Action:** Add JSDoc comments to core functions
+- **Journal:** Fleshed out the API documentation for the newly added endpoints.
