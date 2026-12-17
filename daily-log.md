@@ -7702,3 +7702,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `ui`
 - **Action:** Resolve race condition in caching layer
 - **Journal:** Patched a state bug that took a while to track down in the profiler.
+
+### Thu, 17 Dec 2026 13:44:07 GMT
+- **Type:** DOCS
+- **Scope:** `api`
+- **Action:** Update setup instructions
+- **Journal:** Updated the README for better onboarding of new contributors.
