@@ -7726,3 +7726,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `auth`
 - **Action:** Add responsive grid layout
 - **Journal:** Added the core functionality for this module. Smooth implementation, mostly matching the specs.
+
+### Fri, 18 Dec 2026 08:09:24 GMT
+- **Type:** DOCS
+- **Scope:** `arch`
+- **Action:** Improve contribution guidelines
+- **Journal:** Updated the README for better onboarding of new contributors.
