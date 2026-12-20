@@ -7792,3 +7792,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `api`
 - **Action:** Implement global state management
 - **Journal:** Bootstrapped the new service, setting up the basic connections and middleware.
+
+### Sun, 20 Dec 2026 12:50:39 GMT
+- **Type:** DOCS
+- **Scope:** `setup`
+- **Action:** Update setup instructions
+- **Journal:** Added inline comments to complex algorithmic functions for future reference.
