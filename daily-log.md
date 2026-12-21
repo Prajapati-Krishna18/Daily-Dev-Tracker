@@ -7816,3 +7816,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `components`
 - **Action:** Simplify state management tree
 - **Journal:** Refactored some legacy code to be more readable and maintainable.
+
+### Mon, 21 Dec 2026 08:49:27 GMT
+- **Type:** DOCS
+- **Scope:** `setup`
+- **Action:** Update setup instructions
+- **Journal:** Fleshed out the API documentation for the newly added endpoints.
