@@ -7828,3 +7828,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `database`
 - **Action:** Build reusable UI components
 - **Journal:** Integrated backend API with frontend state nicely. Handled loading and error states.
+
+### Mon, 21 Dec 2026 20:21:23 GMT
+- **Type:** DOCS
+- **Scope:** `api`
+- **Action:** Update architecture diagrams
+- **Journal:** Updated the README for better onboarding of new contributors.
