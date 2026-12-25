@@ -7930,3 +7930,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `state`
 - **Action:** Fix alignment issues on mobile view
 - **Journal:** Fixed the race condition that was triggering sporadic failures in the CI pipeline.
+
+### Fri, 25 Dec 2026 00:53:36 GMT
+- **Type:** DOCS
+- **Scope:** `arch`
+- **Action:** Improve contribution guidelines
+- **Journal:** Updated the README for better onboarding of new contributors.
