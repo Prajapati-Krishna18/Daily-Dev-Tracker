@@ -7954,3 +7954,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `router`
 - **Action:** Add responsive grid layout
 - **Journal:** Added the core functionality for this module. Smooth implementation, mostly matching the specs.
+
+### Fri, 25 Dec 2026 21:15:52 GMT
+- **Type:** DOCS
+- **Scope:** `readme`
+- **Action:** Update architecture diagrams
+- **Journal:** Updated the README for better onboarding of new contributors.
