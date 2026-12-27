@@ -8008,3 +8008,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `services`
 - **Action:** Reorganize folder structure for domain driven design
 - **Journal:** Refactored some legacy code to be more readable and maintainable.
+
+### Sun, 27 Dec 2026 17:27:12 GMT
+- **Type:** LEARNING
+- **Scope:** `system-design`
+- **Action:** Review AWS serverless architecture patterns
+- **Journal:** Spent time learning some new architectural patterns.
