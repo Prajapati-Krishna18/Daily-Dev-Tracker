@@ -8032,3 +8032,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `dsa`
 - **Action:** Review AWS serverless architecture patterns
 - **Journal:** Spent time learning some new architectural patterns.
+
+### Mon, 28 Dec 2026 17:13:18 GMT
+- **Type:** CHORE
+- **Scope:** `build`
+- **Action:** Migrate build tool setup
+- **Journal:** Tweaked the build configuration. Reduced bundle size slightly.
