@@ -8026,3 +8026,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `services`
 - **Action:** Reorganize folder structure for domain driven design
 - **Journal:** Cleaned up tech debt. Broke down large functions into smaller, testable units.
+
+### Mon, 28 Dec 2026 09:44:40 GMT
+- **Type:** LEARNING
+- **Scope:** `dsa`
+- **Action:** Review AWS serverless architecture patterns
+- **Journal:** Spent time learning some new architectural patterns.
