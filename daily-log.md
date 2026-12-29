@@ -8062,3 +8062,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `deps`
 - **Action:** Tweak GitHub Actions CI pipeline
 - **Journal:** Fixed some linter warnings across the codebase and enforced stricter rules.
+
+### Tue, 29 Dec 2026 15:25:00 GMT
+- **Type:** FIX
+- **Scope:** `tests`
+- **Action:** Patch memory leak in effect hook
+- **Journal:** Resolved an issue causing UI jank during scrolling on mobile.
