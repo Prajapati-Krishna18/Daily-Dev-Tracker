@@ -8104,3 +8104,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `readme`
 - **Action:** Document API endpoints with Swagger
 - **Journal:** Updated the README for better onboarding of new contributors.
+
+### Wed, 30 Dec 2026 23:23:52 GMT
+- **Type:** CHORE
+- **Scope:** `ci`
+- **Action:** Tweak GitHub Actions CI pipeline
+- **Journal:** Cleaned up some unused files and configs.
