@@ -8098,3 +8098,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `patterns`
 - **Action:** Practice dynamic programming and graph problems
 - **Journal:** Watched a conference talk and implemented some of the learnings into a sandbox project.
+
+### Wed, 30 Dec 2026 18:36:07 GMT
+- **Type:** DOCS
+- **Scope:** `readme`
+- **Action:** Document API endpoints with Swagger
+- **Journal:** Updated the README for better onboarding of new contributors.
