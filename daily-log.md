@@ -8080,3 +8080,9 @@ This log is automatically updated to track my daily coding practice, feature dev
 - **Scope:** `ui`
 - **Action:** Add dark mode toggle functionality
 - **Journal:** Added the core functionality for this module. Smooth implementation, mostly matching the specs.
+
+### Wed, 30 Dec 2026 01:41:16 GMT
+- **Type:** REFACTOR
+- **Scope:** `hooks`
+- **Action:** Reorganize folder structure for domain driven design
+- **Journal:** Extracted repetitive logic into its own utility function to keep things DRY.
